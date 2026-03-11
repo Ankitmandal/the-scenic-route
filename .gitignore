@@ -1,0 +1,28 @@
+# Secrets & credentials
+credentials.json
+token.json
+*.key
+*.pem
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Keep example config
+!config/.env.example
